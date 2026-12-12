@@ -1,0 +1,242 @@
+[
+  {
+    "id": "ma-birthday",
+    "era": "probability",
+    "text": "In a room of just 23 people, there's a better than 50% chance two of them share a birthday.\n\nWith 70 people, it's 99.9%.",
+    "replies": [
+      "It feels wrong because we imagine **our own** birthday matching someone. But the question is about **any** pair, and 23 people make 23 × 22 ÷ 2 = **253 pairs**.",
+      "Easier to compute the opposite: the chance that nobody matches.\n\nPerson 2 avoids person 1: 364/365.\nPerson 3 avoids both: 363/365.\n…and so on.",
+      "Multiply all 22 fractions:\n364/365 × 363/365 × … × 343/365 ≈ 0.493\n\nSo the chance of at least one shared birthday is 1 − 0.493 ≈ **0.507**.",
+      "This trick — \"compute the complement\" — is one of the most useful in probability. Whenever you see \"at least one\", try 1 − P(none).",
+      "Real-world use: the **birthday attack** in cryptography. Collisions in a hash function turn up far sooner than you'd guess, roughly after √N attempts rather than N."
+    ]
+  },
+  {
+    "id": "ma-montyhall",
+    "era": "probability",
+    "text": "Three doors. A car behind one, goats behind two. You pick door 1.\n\nThe host, who knows where the car is, opens door 3: a goat. Should you switch to door 2?\n\nYes. Switching wins 2/3 of the time.",
+    "replies": [
+      "When you first pick, you have a 1/3 chance of the car. Nothing the host does changes that — so sticking still wins 1/3 of the time.",
+      "That leaves 2/3 for \"the car is behind one of the other two doors\". The host then kindly shows you which of those two is empty. All that 2/3 now sits on the one remaining door.",
+      "Still unconvinced? Imagine 100 doors. You pick one. The host opens 98 others, all goats. Would you stick with your original 1-in-100 guess?",
+      "Key detail: it only works because the host **knows** and **always** opens a goat door. If he opened one at random and happened to show a goat, it really would be 50/50.",
+      "When Marilyn vos Savant published the answer in 1990, she got around 10,000 letters, many from people with PhDs, telling her she was wrong. She wasn't."
+    ]
+  },
+  {
+    "id": "ma-simpson",
+    "era": "statistics",
+    "text": "A treatment can work better for men AND better for women — yet look worse overall.\n\nThis is Simpson's paradox, and it's not a trick.",
+    "replies": [
+      "Classic real example: a 1986 study of kidney stone treatments.\n\nSmall stones: A cured 93%, B cured 87%.\nLarge stones: A cured 73%, B cured 69%.\n\nA wins both.",
+      "Overall, though: A cured 78%, B cured 83%. B looks better!",
+      "Why? Doctors gave the tougher treatment, A, mostly to the hard cases — large stones. B got mostly easy cases. So B's overall number is flattered by its easier patients.",
+      "The hidden variable (stone size) is called a **confounder**. It affects both who gets which treatment and how likely they are to recover.",
+      "Lesson: before trusting an overall average, ask \"are the groups being compared actually alike?\" Averages across mixed groups can point the wrong way."
+    ]
+  },
+  {
+    "id": "ma-regression",
+    "era": "statistics",
+    "text": "Pilots who were praised for a great landing usually did worse next time. Those who were shouted at usually improved.\n\nSo shouting works? No. It's regression to the mean.",
+    "replies": [
+      "This is a real story told by psychologist **Daniel Kahneman**, about Israeli Air Force instructors who believed punishment worked better than praise.",
+      "Every performance is part skill, part luck. An unusually great landing probably involved good luck. Next time, luck is average again — so the result drops, whatever the instructor says.",
+      "Same in reverse: a terrible landing likely included bad luck, so the next one tends to be better.",
+      "You see this everywhere: the \"Sports Illustrated cover jinx\" (athletes appear after a peak), a new treatment that seems to work on people who joined a trial at their sickest, a speed camera installed after a freak year of accidents.",
+      "How to guard against it: compare with a **control group** that went through the same ups and downs but didn't get the intervention."
+    ]
+  },
+  {
+    "id": "ma-baserate",
+    "era": "probability",
+    "text": "A disease affects 1 in 1,000 people. A test for it is 99% accurate. You test positive.\n\nChance you actually have it? About 9%.",
+    "replies": [
+      "Picture 100,000 people.\n\n100 have the disease. The test catches 99 of them.\n99,900 don't. But 1% of them — 999 — test positive anyway.",
+      "Total positives: 99 + 999 = 1,098.\nTrue positives: 99.\n\n99 ÷ 1,098 ≈ **9%**.",
+      "The rarity of the disease — the **base rate** — matters enormously. When something is rare, even a small false-positive rate produces far more false alarms than real cases.",
+      "This is **Bayes' theorem** in action:\nP(disease | positive) = P(positive | disease) × P(disease) ÷ P(positive)",
+      "That's why doctors confirm a positive screening test with a second, different test. Two independent positives push the probability way up."
+    ]
+  },
+  {
+    "id": "ma-gambler",
+    "era": "probability",
+    "text": "In 1913, at the Monte Carlo casino, a roulette ball landed on black 26 times in a row.\n\nGamblers lost millions betting on red — because red was \"due\".",
+    "replies": [
+      "A roulette wheel has no memory. On every spin, the chance of red is the same, no matter what came before.",
+      "This mistake is called the **gambler's fallacy**: believing that past random events change the odds of future independent ones.",
+      "It comes from misunderstanding the **law of large numbers**. Over many spins, the proportion of red does approach its expected value. But it doesn't get there by \"correcting\" streaks — the early streak simply gets diluted by thousands of later spins.",
+      "How unlikely is 26 blacks? On a European wheel, P(black) = 18/37, so (18/37)²⁶ ≈ 1 in 137 million. Rare — but casinos spin millions of times.",
+      "The reverse mistake also exists: the \"hot hand\" belief that a streak will continue. Interestingly, in basketball shooting, a 2018 reanalysis found a small real hot-hand effect after all."
+    ]
+  },
+  {
+    "id": "ma-benford",
+    "era": "statistics",
+    "text": "In many real-world data sets, about 30% of numbers start with the digit 1.\n\nOnly about 5% start with 9. This is Benford's law, and it catches fraudsters.",
+    "replies": [
+      "You might expect each leading digit 1–9 to appear 1/9 ≈ 11% of the time. But for things like populations, river lengths, prices and company accounts, the distribution is:\n\n1: 30.1%\n2: 17.6%\n3: 12.5%\n…\n9: 4.6%",
+      "Formula: P(d) = log₁₀(1 + 1/d).",
+      "Intuition: to grow from 1 to 2 you have to double; from 9 to 10 only +11%. A quantity growing steadily spends much longer with a leading 1 than a leading 9.",
+      "It works best for data spanning several orders of magnitude. It doesn't apply to things like heights, phone numbers or prices set at £9.99.",
+      "Forensic accountants use it: made-up numbers tend to have too few 1s and too many 5s and 6s. It was admitted as evidence in US courts, and used to question election data and spot accounting fraud."
+    ]
+  },
+  {
+    "id": "ma-survivorship",
+    "era": "1943",
+    "text": "In WWII, the US military studied bombers returning from missions and found bullet holes clustered on the wings and fuselage.\n\nSo they planned to add armour there. A statistician said: armour the engines instead.",
+    "replies": [
+      "The statistician was **Abraham Wald**, working for the Statistical Research Group at Columbia University.",
+      "His point: they were only looking at planes that **came back**. Planes hit in the engines mostly didn't come back, so there were few engine holes in the data.",
+      "The missing holes weren't where planes didn't get hit. They were where getting hit was fatal.",
+      "This is **survivorship bias**: drawing conclusions only from the cases that made it through some filter.",
+      "You see it everywhere: \"old buildings were so well made\" (the badly made ones fell down), college dropouts who became billionaires (you don't hear about the rest), and funds that \"always beat the market\" (the losers were closed)."
+    ]
+  },
+  {
+    "id": "ma-correlation",
+    "era": "statistics",
+    "text": "Ice cream sales and drownings rise and fall together.\n\nIce cream doesn't cause drowning. Summer causes both.",
+    "replies": [
+      "Two things are **correlated** when they tend to move together. That alone tells you nothing about which causes which — or whether either does.",
+      "Here the hidden cause is hot weather: more people buy ice cream and more people swim. A variable like this is called a **confounder**.",
+      "Sometimes causation runs backwards. Places with more firefighters have more fire damage — because big fires bring more firefighters.",
+      "And sometimes it's pure coincidence. Tyler Vigen's \"spurious correlations\" project found that films featuring Nicolas Cage tracked the number of people who drowned in swimming pools for about a decade.",
+      "The gold standard for showing causation is a **randomised controlled trial**: randomly assign who gets the treatment, so confounders are spread evenly between groups."
+    ]
+  },
+  {
+    "id": "ma-normal",
+    "era": "statistics",
+    "text": "In a normal distribution, about 68% of values fall within 1 standard deviation of the mean, 95% within 2, and 99.7% within 3.\n\nIt's called the 68–95–99.7 rule.",
+    "replies": [
+      "The **normal distribution** is the classic bell curve: symmetric, with most values near the middle and fewer at the extremes.",
+      "The **standard deviation** (σ) measures spread. Example: adult men's height in the UK has a mean of about 175 cm and σ of about 7 cm.",
+      "So about 68% of men are between 168 and 182 cm, and about 95% between 161 and 189 cm.",
+      "Only 0.3% are more than 3σ away. Six Sigma, the business method, is named after aiming for defects so rare they'd be six standard deviations out.",
+      "Warning: lots of real things are **not** normal — incomes, city sizes, stock market crashes have \"fat tails\", where extreme events are far more common than a bell curve predicts."
+    ]
+  },
+  {
+    "id": "ma-clt",
+    "era": "statistics",
+    "text": "Roll one die and every number is equally likely — a flat distribution.\n\nAverage many dice and the result forms a bell curve. Always.",
+    "replies": [
+      "This is the **central limit theorem**: if you add up (or average) lots of independent random values, the result is approximately normal — almost whatever the original distribution looked like.",
+      "One die: flat. The sum of two dice: a triangle, with 7 most common. Five dice: already looks like a bell.",
+      "Francis Galton showed it with his **Galton board** (1870s): balls bounce left or right off rows of pins and pile up in a bell shape at the bottom.",
+      "It's why the bell curve shows up so often in nature: height, for example, is the result of many small genetic and environmental effects added together.",
+      "It's also why polls work. The average of a random sample is approximately normal around the true value, so we can calculate a margin of error."
+    ]
+  },
+  {
+    "id": "ma-median",
+    "era": "statistics",
+    "text": "Bill Gates walks into a bar. On average, everyone in the bar is now a billionaire.\n\nThis is why we use the median.",
+    "replies": [
+      "The **mean** is the total divided by the count. The **median** is the middle value when everything is lined up in order.",
+      "Say ten people in a bar earn £30,000 each. Mean: £30,000. Median: £30,000.",
+      "Gates walks in. The mean shoots into the hundreds of millions. The median barely moves: still £30,000.",
+      "When data is **skewed** — a few very large values — the mean gets dragged towards them. Incomes and house prices are classic examples, so official statistics usually report the median.",
+      "Rule of thumb: if the mean is much bigger than the median, a small number of huge values are pulling it up."
+    ]
+  },
+  {
+    "id": "ma-pvalue",
+    "era": "1925",
+    "text": "A p-value of 0.05 doesn't mean there's a 95% chance your result is true.\n\nIt's probably the most misunderstood number in science.",
+    "replies": [
+      "A p-value answers: **if there were no real effect**, how likely is it that we'd see data at least this extreme just by chance?",
+      "p = 0.05 means: if the drug did nothing, results this good would turn up about 1 time in 20 by luck.",
+      "It does **not** tell you the probability the hypothesis is true, nor how big or important the effect is.",
+      "The 0.05 cut-off comes from **Ronald Fisher**'s 1925 book, where he called it a \"convenient\" threshold. It hardened into a rule.",
+      "Problem: run 20 tests on nonsense and on average one will hit p < 0.05. Testing lots of things and only reporting the \"significant\" ones is called **p-hacking**, and it's a big cause of studies that don't replicate."
+    ]
+  },
+  {
+    "id": "ma-literarydigest",
+    "era": "1936",
+    "text": "In 1936 a magazine polled over 2 million Americans and predicted a landslide for Alf Landon.\n\nRoosevelt won 46 out of 48 states. A young George Gallup, polling just thousands, got it right.",
+    "replies": [
+      "*The Literary Digest* mailed about 10 million ballots, and around 2.4 million came back. It forecast Landon 57%, Roosevelt 43%.",
+      "Its mailing list came from its own subscribers, telephone directories and car registrations. In the Great Depression, people with phones and cars were wealthier — and more Republican.",
+      "On top of that, people who bother to mail back a survey differ from those who don't: **non-response bias**.",
+      "Roosevelt won with about 61% of the vote. The Digest's credibility collapsed and it closed within two years.",
+      "Lesson: a huge biased sample is worse than a small random one. Size doesn't fix bias."
+    ]
+  },
+  {
+    "id": "ma-lottery",
+    "era": "probability",
+    "text": "The UK National Lottery jackpot odds are about 1 in 45 million.\n\nYou're far more likely to be struck by lightning in your lifetime.",
+    "replies": [
+      "Lotto picks 6 numbers from 59. The number of possible combinations is \"59 choose 6\" = 59×58×57×56×55×54 ÷ (6×5×4×3×2×1) = **45,057,474**.",
+      "The **expected value** of a bet is: (probability × payout), summed over all outcomes, minus what you paid. For lotteries it's always negative — typically you get back around half of what's spent, on average.",
+      "Tip if you do play: avoid popular numbers like birthdays (1–31) or patterns. You won't win more often, but you're less likely to share the jackpot.",
+      "Lightning: lifetime odds in the UK are often quoted as roughly 1 in a million.",
+      "Economists sometimes call lotteries a \"tax on people who are bad at maths\" — though buyers might say they're paying for a few days of daydreaming."
+    ]
+  },
+  {
+    "id": "ma-smallnumbers",
+    "era": "statistics",
+    "text": "The US counties with the lowest kidney cancer rates are mostly rural, sparsely populated places.\n\nSo are the counties with the highest rates.",
+    "replies": [
+      "This example comes from Daniel Kahneman's *Thinking, Fast and Slow*. It's easy to invent stories: fresh air and clean living for the low rates; poverty and poor healthcare for the high ones.",
+      "The real explanation: small counties have few people, so their rates jump around a lot by chance. One extra case in a tiny county can double its rate.",
+      "Large populations average out. Small ones produce extremes at both ends.",
+      "The same trap hit school reform: the Gates Foundation found the best-performing schools were disproportionately small, and invested heavily in small schools. The worst schools were also disproportionately small.",
+      "Rule: be suspicious of extreme results from small samples. Kahneman calls the error the **law of small numbers**."
+    ]
+  },
+  {
+    "id": "ma-coupon",
+    "era": "probability",
+    "text": "A sticker album has 600 stickers. If every pack is random, how many stickers do you need to buy to complete it?\n\nOn average, over 4,000.",
+    "replies": [
+      "This is the **coupon collector's problem**. Early on almost every sticker is new. Near the end, almost everything is a duplicate.",
+      "With n stickers, when you already have k, the chance the next one is new is (n − k)/n. So on average you need n/(n − k) more stickers to get it.",
+      "Add those up for every k: n × (1 + 1/2 + 1/3 + … + 1/n). That sum is about ln(n) + 0.58.",
+      "For n = 600: 600 × (ln 600 + 0.58) ≈ 600 × 6.98 ≈ **4,190 stickers**. Getting the last sticker alone takes about 600 on average.",
+      "That's why swapping with friends helps so much — and why sticker companies let you order the last few directly."
+    ]
+  },
+  {
+    "id": "ma-secretary",
+    "era": "probability",
+    "text": "You're interviewing candidates one by one and must decide on the spot — no going back.\n\nBest strategy: reject the first 37%, then pick the first one better than all of them.",
+    "replies": [
+      "This is the **secretary problem** (or \"optimal stopping\"). You only know how candidates compare to those you've already seen.",
+      "Stop too early and you miss better people later. Wait too long and the best may already be gone.",
+      "The optimal rule: look at the first n/e ≈ **37%** without choosing, to set a benchmark. Then pick the next one who beats them all.",
+      "Remarkably, this picks the single best candidate about **37%** of the time, however many candidates there are.",
+      "People have applied it, half-jokingly, to flat-hunting and dating: if you plan to search between ages 18 and 40, the 37% point is around 26. The astronomer Johannes Kepler reportedly agonised over 11 candidates for his second wife."
+    ]
+  },
+  {
+    "id": "ma-germantank",
+    "era": "1940s",
+    "text": "In WWII, the Allies estimated German tank production from the serial numbers on captured tanks.\n\nThe statistics beat the spies by a mile.",
+    "replies": [
+      "German tanks and their parts had sequential serial numbers. Allied statisticians collected numbers from captured and destroyed tanks.",
+      "If tanks are numbered 1 to N and you've seen k of them with the highest being m, a good estimate is:\nN ≈ m + m/k − 1",
+      "Intuition: the gaps between the numbers you've seen suggest how big the gap above your highest number probably is.",
+      "For one month in 1942, intelligence estimates said about 1,550 tanks. The statistical estimate was 327. German records found after the war showed 342.",
+      "This is now called the **German tank problem**, and it shows up anywhere things are numbered — like estimating how many iPhones were sold from serial numbers."
+    ]
+  },
+  {
+    "id": "ma-prosecutor",
+    "era": "1999",
+    "text": "A mother was convicted of murdering her two babies partly because an expert said the chance of two cot deaths in one family was 1 in 73 million.\n\nThe statistics were badly wrong. She was freed in 2003.",
+    "replies": [
+      "**Sally Clark**, a solicitor, lost two baby sons to apparent sudden infant death syndrome (SIDS). In 1999 she was convicted of murder.",
+      "Paediatrician Roy Meadow testified that the risk of one SIDS death in a family like hers was 1 in 8,543, so two would be 8,543² ≈ 1 in 73 million.",
+      "Error 1: squaring assumes the deaths are **independent**. But genetic and environmental factors make a second SIDS death in the same family much more likely.",
+      "Error 2, the **prosecutor's fallacy**: \"1 in 73 million\" is the chance of two cot deaths, not the chance she was innocent. Double infant murder is also extremely rare. You have to compare the two explanations, not look at one.",
+      "The Royal Statistical Society publicly criticised the evidence. Her conviction was overturned in 2003, but she never recovered and died in 2007. Several similar convictions were reviewed."
+    ]
+  }
+]

@@ -1,0 +1,754 @@
+[
+  {
+    "id": "po-jingyesi",
+    "era": "c. 726",
+    "poem": {
+      "title": "静夜思",
+      "titlePy": "jìng yè sī",
+      "author": "李白",
+      "authorPy": "lǐ bái",
+      "dynasty": "唐",
+      "lines": [
+        [
+          "床前明月光，",
+          "chuáng qián míng yuè guāng"
+        ],
+        [
+          "疑是地上霜。",
+          "yí shì dì shàng shuāng"
+        ],
+        [
+          "举头望明月，",
+          "jǔ tóu wàng míng yuè"
+        ],
+        [
+          "低头思故乡。",
+          "dī tóu sī gù xiāng"
+        ]
+      ]
+    },
+    "replies": [
+      "**Quiet Night Thoughts**\n\nBefore my bed, bright moonlight —\nI took it for frost on the ground.\nI raise my head to gaze at the bright moon,\nlower it, and think of home.",
+      "Key words:\n{疑|yí} — to suspect, to half-believe. The poet isn't sure at first: is it light, or frost?\n{举头|jǔ tóu} / {低头|dī tóu} — raise the head / lower the head. The poem turns on this one physical movement.\n{故乡|gù xiāng} — hometown, the place you come from.",
+      "李白 wrote this around age 26, in Yangzhou, far from his home in Sichuan. It's probably the most memorised poem in China: most children learn it before they can read.",
+      "A long debate: what is {床|chuáng}? Not necessarily a bed. Some scholars argue it's the railing around a well (井栏), which would put the poet outdoors. Nobody has settled it.",
+      "The poem uses only common characters and no allusions. That plainness is the point: one moment of moonlight becomes homesickness anyone can feel. 月亮 in Chinese poetry very often means \"thinking of someone far away\" — the same moon shines on both of you."
+    ]
+  },
+  {
+    "id": "po-chunxiao",
+    "era": "c. 730",
+    "poem": {
+      "title": "春晓",
+      "titlePy": "chūn xiǎo",
+      "author": "孟浩然",
+      "authorPy": "mèng hào rán",
+      "dynasty": "唐",
+      "lines": [
+        [
+          "春眠不觉晓，",
+          "chūn mián bù jué xiǎo"
+        ],
+        [
+          "处处闻啼鸟。",
+          "chù chù wén tí niǎo"
+        ],
+        [
+          "夜来风雨声，",
+          "yè lái fēng yǔ shēng"
+        ],
+        [
+          "花落知多少。",
+          "huā luò zhī duō shǎo"
+        ]
+      ]
+    },
+    "replies": [
+      "**Spring Dawn**\n\nSpring sleep — I didn't notice the dawn.\nEverywhere, I hear birds singing.\nLast night, the sound of wind and rain;\nhow many flowers fell, I wonder?",
+      "Key words:\n{晓|xiǎo} — dawn, daybreak.\n{闻|wén} — in classical Chinese \"to hear\", not \"to smell\" as in modern 闻.\n{啼鸟|tí niǎo} — singing (literally \"crying\") birds.\n{知多少|zhī duō shǎo} — \"who knows how many?\" A question with no answer.",
+      "Notice the order. You wake up happy (birdsong), then remember last night's storm, then wonder about the fallen flowers. Joy turns into a gentle sadness in twenty characters.",
+      "孟浩然 was famous as a recluse who never got an official post. He lived mostly near his home in Xiangyang and wrote about quiet rural life — the 山水田园 (landscape and farmland) school of poetry, alongside 王维.",
+      "\"春眠不觉晓\" is still used jokingly today when someone oversleeps on a spring morning."
+    ]
+  },
+  {
+    "id": "po-guanquelou",
+    "era": "c. 720",
+    "poem": {
+      "title": "登鹳雀楼",
+      "titlePy": "dēng guàn què lóu",
+      "author": "王之涣",
+      "authorPy": "wáng zhī huàn",
+      "dynasty": "唐",
+      "lines": [
+        [
+          "白日依山尽，",
+          "bái rì yī shān jìn"
+        ],
+        [
+          "黄河入海流。",
+          "huáng hé rù hǎi liú"
+        ],
+        [
+          "欲穷千里目，",
+          "yù qióng qiān lǐ mù"
+        ],
+        [
+          "更上一层楼。",
+          "gèng shàng yì céng lóu"
+        ]
+      ]
+    },
+    "replies": [
+      "**Climbing Stork Tower**\n\nThe white sun sinks behind the mountains,\nthe Yellow River flows into the sea.\nIf you want to see a thousand li further,\nclimb one more storey.",
+      "Key words:\n{依|yī} — to lean on; the sun \"leans on\" the mountain as it sets.\n{欲|yù} — to wish, want to.\n{穷|qióng} — here \"to exhaust, reach the end of\", not \"poor\".\n{更上一层楼|gèng shàng yì céng lóu} — go up one more floor.",
+      "The last two lines became an everyday saying. \"更上一层楼\" now means \"to reach a higher level, to improve further\" — you'll hear it in speeches, exams and adverts.",
+      "鹳雀楼 (Stork Tower) stood in Shanxi, overlooking the Yellow River. The original was destroyed in the Yuan dynasty; a reconstruction was completed in 2002.",
+      "Physically, you can't see the Yellow River reach the sea from there — it's hundreds of kilometres away. The poet is describing what the mind sees, not just the eye."
+    ]
+  },
+  {
+    "id": "po-xiangsi",
+    "era": "8th century",
+    "poem": {
+      "title": "相思",
+      "titlePy": "xiāng sī",
+      "author": "王维",
+      "authorPy": "wáng wéi",
+      "dynasty": "唐",
+      "lines": [
+        [
+          "红豆生南国，",
+          "hóng dòu shēng nán guó"
+        ],
+        [
+          "春来发几枝。",
+          "chūn lái fā jǐ zhī"
+        ],
+        [
+          "愿君多采撷，",
+          "yuàn jūn duō cǎi xié"
+        ],
+        [
+          "此物最相思。",
+          "cǐ wù zuì xiāng sī"
+        ]
+      ]
+    },
+    "replies": [
+      "**Longing**\n\nRed beans grow in the southern lands;\nwhen spring comes, how many new sprigs?\nI hope you'll gather plenty —\nthese, most of all, mean longing.",
+      "Key words:\n{红豆|hóng dòu} — not the kidney beans you cook! These are the bright red, poisonous seeds of a tree, also called {相思豆|xiāng sī dòu}, \"longing beans\".\n{采撷|cǎi xié} — to pick, gather.\n{君|jūn} — a respectful \"you\".",
+      "There's a legend behind the beans: a woman whose husband died at the frontier wept under a tree until she died, and her tears became red seeds.",
+      "Though it reads as a love poem, 王维 probably wrote it for a friend, the musician 李龟年. In Tang poetry, deep friendship between men was often written in the same language as love.",
+      "Fun detail: 李龟年 is said to have sung this poem at a banquet after the An Lushan rebellion, and the whole room fell silent thinking of better days."
+    ]
+  },
+  {
+    "id": "po-jiangxue",
+    "era": "c. 806",
+    "poem": {
+      "title": "江雪",
+      "titlePy": "jiāng xuě",
+      "author": "柳宗元",
+      "authorPy": "liǔ zōng yuán",
+      "dynasty": "唐",
+      "lines": [
+        [
+          "千山鸟飞绝，",
+          "qiān shān niǎo fēi jué"
+        ],
+        [
+          "万径人踪灭。",
+          "wàn jìng rén zōng miè"
+        ],
+        [
+          "孤舟蓑笠翁，",
+          "gū zhōu suō lì wēng"
+        ],
+        [
+          "独钓寒江雪。",
+          "dú diào hán jiāng xuě"
+        ]
+      ]
+    },
+    "replies": [
+      "**River Snow**\n\nOver a thousand hills, no birds fly.\nOn ten thousand paths, no footprints.\nIn a lone boat, an old man in straw cape and hat\nfishes alone in the cold river snow.",
+      "Key words:\n{绝|jué} — cut off, gone completely.\n{踪|zōng} — trace, footprint.\n{蓑笠|suō lì} — a straw rain cape and a bamboo hat.\n{翁|wēng} — old man.",
+      "A hidden trick: read the first character of each line downwards — 千、万、孤、独. It goes from \"thousand\" and \"ten thousand\" down to \"lonely\" and \"alone\". The whole poem zooms in on one tiny figure.",
+      "柳宗元 wrote it in exile. He'd joined a failed reform movement in 805 and was sent to Yongzhou in the far south, a demotion that lasted ten years.",
+      "The old fisherman is usually read as the poet himself: isolated, cold, but stubbornly carrying on. It's one of the most painted scenes in Chinese art."
+    ]
+  },
+  {
+    "id": "po-xilinbi",
+    "era": "1084",
+    "poem": {
+      "title": "题西林壁",
+      "titlePy": "tí xī lín bì",
+      "author": "苏轼",
+      "authorPy": "sū shì",
+      "dynasty": "宋",
+      "lines": [
+        [
+          "横看成岭侧成峰，",
+          "héng kàn chéng lǐng cè chéng fēng"
+        ],
+        [
+          "远近高低各不同。",
+          "yuǎn jìn gāo dī gè bù tóng"
+        ],
+        [
+          "不识庐山真面目，",
+          "bù shí lú shān zhēn miàn mù"
+        ],
+        [
+          "只缘身在此山中。",
+          "zhǐ yuán shēn zài cǐ shān zhōng"
+        ]
+      ]
+    },
+    "replies": [
+      "**Written on the Wall of West Forest Temple**\n\nSeen from the front, a ridge; from the side, a peak —\nfar, near, high, low, each view is different.\nI can't make out Mount Lu's true face,\nonly because I'm standing in the middle of it.",
+      "Key words:\n{岭|lǐng} — a ridge. {峰|fēng} — a peak.\n{真面目|zhēn miàn mù} — true face, true nature.\n{缘|yuán} — because of.",
+      "Two phrases from this poem are everyday Chinese: {庐山真面目|lú shān zhēn miàn mù} means the true nature of something, and {只缘身在此山中|zhǐ yuán shēn zài cǐ shān zhōng} is quoted when someone is too close to a situation to see it clearly — like {当局者迷|dāng jú zhě mí}, \"the player is blind, the onlooker sees\".",
+      "苏轼 (also called 苏东坡) wrote this in 1084 after visiting 庐山 in Jiangxi. He'd just come out of years of exile following a political scandal over his poems.",
+      "Unlike most Tang poems, this one is less about feeling and more about an idea — very typical of Song dynasty poetry, which loved philosophy (理趣)."
+    ]
+  },
+  {
+    "id": "po-chunwang",
+    "era": "757",
+    "poem": {
+      "title": "春望",
+      "titlePy": "chūn wàng",
+      "author": "杜甫",
+      "authorPy": "dù fǔ",
+      "dynasty": "唐",
+      "lines": [
+        [
+          "国破山河在，",
+          "guó pò shān hé zài"
+        ],
+        [
+          "城春草木深。",
+          "chéng chūn cǎo mù shēn"
+        ],
+        [
+          "感时花溅泪，",
+          "gǎn shí huā jiàn lèi"
+        ],
+        [
+          "恨别鸟惊心。",
+          "hèn bié niǎo jīng xīn"
+        ],
+        [
+          "烽火连三月，",
+          "fēng huǒ lián sān yuè"
+        ],
+        [
+          "家书抵万金。",
+          "jiā shū dǐ wàn jīn"
+        ],
+        [
+          "白头搔更短，",
+          "bái tóu sāo gèng duǎn"
+        ],
+        [
+          "浑欲不胜簪。",
+          "hún yù bù shèng zān"
+        ]
+      ]
+    },
+    "replies": [
+      "**Spring View**\n\nThe state is broken, but hills and rivers remain;\nspring in the city, grass and trees grow deep.\nGrieving the times, flowers draw my tears;\nhating separation, birds startle my heart.\nBeacon fires have burned three months on end;\na letter from home is worth ten thousand in gold.\nI scratch my white hair, it grows ever thinner —\nsoon it won't even hold a hairpin.",
+      "Key words:\n{烽火|fēng huǒ} — beacon fires, i.e. war.\n{抵|dǐ} — to be worth.\n{搔|sāo} — to scratch.\n{簪|zān} — a hairpin; Tang men pinned their hair up in a topknot.",
+      "Context: in 755 the general An Lushan rebelled and captured the capital, Chang'an. 杜甫 was trapped there in 757 while his family was elsewhere. This is what he saw.",
+      "The first line is one of the most quoted in Chinese: \"国破山河在\" — governments collapse, but the land endures. It's been cited in every war China has been through since.",
+      "\"家书抵万金\" is still used today to say how precious news from home is. 杜甫 is called 诗圣, the Sage of Poetry, partly because he wrote so honestly about ordinary people's suffering."
+    ]
+  },
+  {
+    "id": "po-fengqiao",
+    "era": "c. 756",
+    "poem": {
+      "title": "枫桥夜泊",
+      "titlePy": "fēng qiáo yè bó",
+      "author": "张继",
+      "authorPy": "zhāng jì",
+      "dynasty": "唐",
+      "lines": [
+        [
+          "月落乌啼霜满天，",
+          "yuè luò wū tí shuāng mǎn tiān"
+        ],
+        [
+          "江枫渔火对愁眠。",
+          "jiāng fēng yú huǒ duì chóu mián"
+        ],
+        [
+          "姑苏城外寒山寺，",
+          "gū sū chéng wài hán shān sì"
+        ],
+        [
+          "夜半钟声到客船。",
+          "yè bàn zhōng shēng dào kè chuán"
+        ]
+      ]
+    },
+    "replies": [
+      "**Night Mooring at Maple Bridge**\n\nThe moon sets, crows caw, frost fills the sky;\nriver maples and fishing lights face my troubled sleep.\nOutside the city of Gusu, from Cold Mountain Temple,\nthe midnight bell reaches my traveller's boat.",
+      "Key words:\n{乌|wū} — crow.\n{渔火|yú huǒ} — the lamps on fishing boats.\n{愁眠|chóu mián} — sleeping with a worried heart.\n{姑苏|gū sū} — an old name for Suzhou.",
+      "张继 is remembered for almost nothing except this poem. Legend says he'd just failed the imperial exam, which explains the 愁 (sorrow) in the second line.",
+      "寒山寺 is real and still stands in Suzhou. Every New Year's Eve it rings its bell 108 times, and for decades it's been a pilgrimage for Japanese visitors, because the poem is famous in Japan too.",
+      "A Song dynasty critic, 欧阳修, complained that temples don't ring bells at midnight. Later writers pointed out that in Suzhou, they did. Poetry 1, critics 0."
+    ]
+  },
+  {
+    "id": "po-rumengling",
+    "era": "c. 1100",
+    "poem": {
+      "title": "如梦令",
+      "titlePy": "rú mèng lìng",
+      "author": "李清照",
+      "authorPy": "lǐ qīng zhào",
+      "dynasty": "宋",
+      "lines": [
+        [
+          "昨夜雨疏风骤，",
+          "zuó yè yǔ shū fēng zhòu"
+        ],
+        [
+          "浓睡不消残酒。",
+          "nóng shuì bù xiāo cán jiǔ"
+        ],
+        [
+          "试问卷帘人，",
+          "shì wèn juǎn lián rén"
+        ],
+        [
+          "却道海棠依旧。",
+          "què dào hǎi táng yī jiù"
+        ],
+        [
+          "知否，知否？",
+          "zhī fǒu zhī fǒu"
+        ],
+        [
+          "应是绿肥红瘦。",
+          "yīng shì lǜ féi hóng shòu"
+        ]
+      ]
+    },
+    "replies": [
+      "**Like a Dream**\n\nLast night, sparse rain and gusting wind;\ndeep sleep didn't clear the last of the wine.\nI ask the maid rolling up the blinds —\nshe says the crabapple blossoms are just the same.\nDon't you know? Don't you know?\nThe green must be plump, the red grown thin.",
+      "Key words:\n{骤|zhòu} — sudden, strong (of wind).\n{卷帘人|juǎn lián rén} — the person rolling up the blinds, a maid.\n{海棠|hǎi táng} — crabapple blossom.\n{绿肥红瘦|lǜ féi hóng shòu} — \"green fat, red thin\": leaves thriving, flowers blown away.",
+      "This isn't a 诗 but a 词 (cí): lyrics written to an existing tune. \"如梦令\" is the name of the tune, not the subject, which is why so many different 词 share the same title.",
+      "李清照 is China's most celebrated woman poet. She wrote this as a teenager, and the phrase \"绿肥红瘦\" made her famous almost overnight.",
+      "A 2018 Chinese TV drama borrowed the line for its title: 《知否知否应是绿肥红瘦》, so a whole new generation learned the poem from TV."
+    ]
+  },
+  {
+    "id": "po-youziyin",
+    "era": "c. 800",
+    "poem": {
+      "title": "游子吟",
+      "titlePy": "yóu zǐ yín",
+      "author": "孟郊",
+      "authorPy": "mèng jiāo",
+      "dynasty": "唐",
+      "lines": [
+        [
+          "慈母手中线，",
+          "cí mǔ shǒu zhōng xiàn"
+        ],
+        [
+          "游子身上衣。",
+          "yóu zǐ shēn shàng yī"
+        ],
+        [
+          "临行密密缝，",
+          "lín xíng mì mì féng"
+        ],
+        [
+          "意恐迟迟归。",
+          "yì kǒng chí chí guī"
+        ],
+        [
+          "谁言寸草心，",
+          "shuí yán cùn cǎo xīn"
+        ],
+        [
+          "报得三春晖。",
+          "bào dé sān chūn huī"
+        ]
+      ]
+    },
+    "replies": [
+      "**Song of the Wandering Son**\n\nThe thread in a loving mother's hand\nbecomes the clothes on her travelling son.\nBefore he leaves she sews them tight and close,\nafraid he'll be slow to come home.\nWho says the heart of an inch of grass\ncan ever repay the sunshine of spring?",
+      "Key words:\n{游子|yóu zǐ} — someone far from home.\n{密密缝|mì mì féng} — stitching closely, tightly.\n{寸草|cùn cǎo} — \"inch-tall grass\": the child.\n{三春晖|sān chūn huī} — the sunlight of the three spring months: the mother's love.",
+      "孟郊 wrote this when he was about 50, after finally passing the imperial exam on his third try and getting a minor post. He sent for his mother to live with him.",
+      "The final image is the heart of it: a blade of grass can never repay the sun. In other words, children can never fully repay their parents' love.",
+      "It's the poem most often read on Mother's Day in China, and many students learn it in primary school."
+    ]
+  },
+  {
+    "id": "po-yonge",
+    "era": "c. 650",
+    "poem": {
+      "title": "咏鹅",
+      "titlePy": "yǒng é",
+      "author": "骆宾王",
+      "authorPy": "luò bīn wáng",
+      "dynasty": "唐",
+      "lines": [
+        [
+          "鹅，鹅，鹅，",
+          "é é é"
+        ],
+        [
+          "曲项向天歌。",
+          "qū xiàng xiàng tiān gē"
+        ],
+        [
+          "白毛浮绿水，",
+          "bái máo fú lǜ shuǐ"
+        ],
+        [
+          "红掌拨清波。",
+          "hóng zhǎng bō qīng bō"
+        ]
+      ]
+    },
+    "replies": [
+      "**Ode to the Goose**\n\nGoose, goose, goose —\ncurving its neck, it sings to the sky.\nWhite feathers float on green water,\nred feet paddle the clear waves.",
+      "Key words:\n{曲项|qū xiàng} — bent neck.\n{浮|fú} — to float.\n{掌|zhǎng} — palm; here the goose's webbed foot.\n{拨|bō} — to push, stir.",
+      "Tradition says 骆宾王 wrote this at **seven years old**, when a guest pointed at geese in a pond and asked him to make a poem.",
+      "Look at the colours: 白 white, 绿 green, 红 red, 清 clear. It's a child's painting in words — and the first line copies the goose's honking.",
+      "Grown-up 骆宾王 had a dramatic life: he wrote a famous attack on Empress 武则天 for a rebellion in 684. When she read it she reportedly said it was a pity such talent wasn't working for her. After the rebellion failed, he vanished."
+    ]
+  },
+  {
+    "id": "po-minnong",
+    "era": "c. 800",
+    "poem": {
+      "title": "悯农",
+      "titlePy": "mǐn nóng",
+      "author": "李绅",
+      "authorPy": "lǐ shēn",
+      "dynasty": "唐",
+      "lines": [
+        [
+          "锄禾日当午，",
+          "chú hé rì dāng wǔ"
+        ],
+        [
+          "汗滴禾下土。",
+          "hàn dī hé xià tǔ"
+        ],
+        [
+          "谁知盘中餐，",
+          "shuí zhī pán zhōng cān"
+        ],
+        [
+          "粒粒皆辛苦。",
+          "lì lì jiē xīn kǔ"
+        ]
+      ]
+    },
+    "replies": [
+      "**Pity the Farmers**\n\nHoeing the crops under the midday sun,\nsweat drips into the soil beneath.\nWho knows that the food on our plates —\nevery single grain — comes from hard toil?",
+      "Key words:\n{锄|chú} — to hoe, weed.\n{禾|hé} — growing grain.\n{皆|jiē} — all, every.\n{辛苦|xīn kǔ} — hard work, toil.",
+      "This is the poem Chinese parents quote when a child leaves rice in the bowl. \"粒粒皆辛苦\" is practically a household rule.",
+      "李绅 wrote two 悯农 poems. The other one is darker: even in a good harvest year, \"农夫犹饿死\" — farmers still starve, because of heavy taxes.",
+      "Irony of history: 李绅 later became a high official and, according to some anecdotes, lived very lavishly. Historians argue how much of that is true."
+    ]
+  },
+  {
+    "id": "po-lushanpubu",
+    "era": "c. 725",
+    "poem": {
+      "title": "望庐山瀑布",
+      "titlePy": "wàng lú shān pù bù",
+      "author": "李白",
+      "authorPy": "lǐ bái",
+      "dynasty": "唐",
+      "lines": [
+        [
+          "日照香炉生紫烟，",
+          "rì zhào xiāng lú shēng zǐ yān"
+        ],
+        [
+          "遥看瀑布挂前川。",
+          "yáo kàn pù bù guà qián chuān"
+        ],
+        [
+          "飞流直下三千尺，",
+          "fēi liú zhí xià sān qiān chǐ"
+        ],
+        [
+          "疑是银河落九天。",
+          "yí shì yín hé luò jiǔ tiān"
+        ]
+      ]
+    },
+    "replies": [
+      "**Gazing at the Waterfall on Mount Lu**\n\nSun on Incense Burner Peak raises a purple haze;\nfrom afar, the waterfall hangs over the river ahead.\nFlying, it plunges straight down three thousand feet —\nas if the Milky Way were falling from the ninth heaven.",
+      "Key words:\n{香炉|xiāng lú} — Incense Burner Peak, a mountain on 庐山 named for its shape and mist.\n{挂|guà} — to hang. A waterfall that \"hangs\" is a great image.\n{银河|yín hé} — the Milky Way (\"silver river\").\n{九天|jiǔ tiān} — the highest of the nine heavens.",
+      "Classic 李白: huge exaggeration. 三千尺 is about 1 km; the real falls are much smaller. Chinese critics call this 夸张 — and they love it.",
+      "Compare with 苏轼's 题西林壁, also about 庐山: 李白 stands back and sees a cosmic waterfall; 苏轼 stands inside and can't see the mountain at all. Tang feeling vs Song thinking.",
+      "\"飞流直下三千尺\" is still used to describe any spectacular waterfall — or, jokingly, a stock market crash."
+    ]
+  },
+  {
+    "id": "po-weicheng",
+    "era": "8th century",
+    "poem": {
+      "title": "送元二使安西",
+      "titlePy": "sòng yuán èr shǐ ān xī",
+      "author": "王维",
+      "authorPy": "wáng wéi",
+      "dynasty": "唐",
+      "lines": [
+        [
+          "渭城朝雨浥轻尘，",
+          "wèi chéng zhāo yǔ yì qīng chén"
+        ],
+        [
+          "客舍青青柳色新。",
+          "kè shè qīng qīng liǔ sè xīn"
+        ],
+        [
+          "劝君更尽一杯酒，",
+          "quàn jūn gèng jìn yì bēi jiǔ"
+        ],
+        [
+          "西出阳关无故人。",
+          "xī chū yáng guān wú gù rén"
+        ]
+      ]
+    },
+    "replies": [
+      "**Seeing Off Yuan Er on His Mission to Anxi**\n\nIn Weicheng, morning rain has settled the light dust;\nby the inn, the willows are fresh and green.\nI urge you, drain one more cup of wine —\nwest of Yang Pass, you'll have no old friends.",
+      "Key words:\n{浥|yì} — to moisten.\n{柳|liǔ} — willow. {柳|liǔ} sounds like {留|liú}, \"stay\", so willows mean farewell; people snapped off willow twigs for departing friends.\n{阳关|yáng guān} — Yang Pass, gateway to the western deserts.",
+      "元二 means \"Yuan, the second son\". He was heading to 安西, the Tang protectorate in today's Xinjiang — thousands of kilometres away.",
+      "The poem was set to music as 《阳关三叠》 (Three Variations on Yang Pass), with the last line sung three times. It became the standard farewell song for centuries.",
+      "Notice what's missing: no tears, no \"I'll miss you\". Just rain, willows, and one more drink. The sadness is all in the last line."
+    ]
+  },
+  {
+    "id": "po-huanghelou",
+    "era": "c. 730",
+    "poem": {
+      "title": "黄鹤楼送孟浩然之广陵",
+      "titlePy": "huáng hè lóu sòng mèng hào rán zhī guǎng líng",
+      "author": "李白",
+      "authorPy": "lǐ bái",
+      "dynasty": "唐",
+      "lines": [
+        [
+          "故人西辞黄鹤楼，",
+          "gù rén xī cí huáng hè lóu"
+        ],
+        [
+          "烟花三月下扬州。",
+          "yān huā sān yuè xià yáng zhōu"
+        ],
+        [
+          "孤帆远影碧空尽，",
+          "gū fān yuǎn yǐng bì kōng jìn"
+        ],
+        [
+          "唯见长江天际流。",
+          "wéi jiàn cháng jiāng tiān jì liú"
+        ]
+      ]
+    },
+    "replies": [
+      "**At Yellow Crane Tower, Seeing Off Meng Haoran to Guangling**\n\nMy old friend leaves the west at Yellow Crane Tower;\nin the third month, through misty blossoms, he goes down to Yangzhou.\nThe far shadow of a lone sail fades into the blue sky —\nall I see is the Yangtze flowing to the horizon.",
+      "Key words:\n{辞|cí} — to take leave.\n{烟花|yān huā} — here \"misty flowers\" of spring, not fireworks (its modern meaning)!\n{碧空|bì kōng} — blue sky.\n{天际|tiān jì} — the horizon.",
+      "Yes, this is the same 孟浩然 who wrote 春晓. 李白 was about 12 years younger and openly admired him: in another poem he says \"吾爱孟夫子\" — I love Master Meng.",
+      "The last two lines are a camera shot: 李白 keeps watching the boat until it disappears, then keeps watching the river. That's how long he stood there.",
+      "\"烟花三月下扬州\" is now the tourism slogan of Yangzhou, and spring is its high season."
+    ]
+  },
+  {
+    "id": "po-chusai",
+    "era": "c. 724",
+    "poem": {
+      "title": "出塞",
+      "titlePy": "chū sài",
+      "author": "王昌龄",
+      "authorPy": "wáng chāng líng",
+      "dynasty": "唐",
+      "lines": [
+        [
+          "秦时明月汉时关，",
+          "qín shí míng yuè hàn shí guān"
+        ],
+        [
+          "万里长征人未还。",
+          "wàn lǐ cháng zhēng rén wèi huán"
+        ],
+        [
+          "但使龙城飞将在，",
+          "dàn shǐ lóng chéng fēi jiàng zài"
+        ],
+        [
+          "不教胡马度阴山。",
+          "bú jiào hú mǎ dù yīn shān"
+        ]
+      ]
+    },
+    "replies": [
+      "**Out to the Frontier**\n\nThe bright moon of Qin, the passes of Han —\nmen marched ten thousand li and never came home.\nIf only the Flying General of Dragon City were here,\nno nomad horse would cross the Yin Mountains.",
+      "Key words:\n{关|guān} — frontier pass.\n{但使|dàn shǐ} — if only.\n{飞将|fēi jiàng} — \"Flying General\", the nickname of 李广, a Han general the Xiongnu feared.\n{阴山|yīn shān} — the Yin Mountains in Inner Mongolia, the old frontier.",
+      "The first line is famous for a trick called {互文|hù wén}: it really means \"the moon and passes of Qin and Han\" — the same moon, the same walls, the same endless wars for a thousand years.",
+      "王昌龄 was known as the master of the four-line 七言绝句 and especially of 边塞诗, frontier poetry about soldiers and deserts.",
+      "A Ming critic called this the best 七言绝句 of the Tang dynasty. Not everyone agrees, but it's always in the conversation."
+    ]
+  },
+  {
+    "id": "po-qingming",
+    "era": "c. 840",
+    "poem": {
+      "title": "清明",
+      "titlePy": "qīng míng",
+      "author": "杜牧",
+      "authorPy": "dù mù",
+      "dynasty": "唐",
+      "lines": [
+        [
+          "清明时节雨纷纷，",
+          "qīng míng shí jié yǔ fēn fēn"
+        ],
+        [
+          "路上行人欲断魂。",
+          "lù shàng xíng rén yù duàn hún"
+        ],
+        [
+          "借问酒家何处有，",
+          "jiè wèn jiǔ jiā hé chù yǒu"
+        ],
+        [
+          "牧童遥指杏花村。",
+          "mù tóng yáo zhǐ xìng huā cūn"
+        ]
+      ]
+    },
+    "replies": [
+      "**Qingming**\n\nAt Qingming the rain falls thick and fine;\ntravellers on the road are close to heartbreak.\nI ask where I might find a tavern —\na cowherd boy points far off to Apricot Blossom Village.",
+      "Key words:\n{清明|qīng míng} — the Qingming festival in early April, when families sweep ancestors' graves.\n{纷纷|fēn fēn} — falling thick and fast.\n{断魂|duàn hún} — \"soul-breaking\", deeply sad.\n{牧童|mù tóng} — a boy herding cattle.",
+      "It's the poem everyone recites on Qingming, and it really does tend to rain then.",
+      "A popular party trick: re-punctuate it into a short play or a 词. \"清明时节雨，纷纷路上行人，欲断魂……\" Same characters, new poem.",
+      "Several towns claim to be the real 杏花村. One in Shanxi made its name famous with 汾酒, a sorghum liquor — so the cowherd is still pointing people to a drink."
+    ]
+  },
+  {
+    "id": "po-guyuancao",
+    "era": "c. 788",
+    "poem": {
+      "title": "赋得古原草送别",
+      "titlePy": "fù dé gǔ yuán cǎo sòng bié",
+      "author": "白居易",
+      "authorPy": "bái jū yì",
+      "dynasty": "唐",
+      "lines": [
+        [
+          "离离原上草，",
+          "lí lí yuán shàng cǎo"
+        ],
+        [
+          "一岁一枯荣。",
+          "yí suì yì kū róng"
+        ],
+        [
+          "野火烧不尽，",
+          "yě huǒ shāo bú jìn"
+        ],
+        [
+          "春风吹又生。",
+          "chūn fēng chuī yòu shēng"
+        ]
+      ]
+    },
+    "replies": [
+      "**Grass on the Ancient Plain** (first four of eight lines)\n\nLush, lush, the grass on the plain —\nonce a year it withers and thrives.\nWildfire can't burn it all away;\nwhen the spring wind blows, it grows again.",
+      "Key words:\n{离离|lí lí} — thick and lush.\n{枯荣|kū róng} — withering and flourishing.\n{尽|jìn} — completely, to the end.",
+      "白居易 wrote it at about 16 for an exam exercise (that's what {赋得|fù dé} in the title means: \"written on an assigned topic\").",
+      "The story goes he showed it to a famous official, 顾况, who joked about his name: \"长安米贵，居大不易\" — rice in the capital is expensive; living here (居) won't be easy (易). Then he read \"野火烧不尽，春风吹又生\" and said: with lines like that, living here will be easy.",
+      "Those two lines are now the classic image of resilience — something that can't be destroyed, coming back every spring."
+    ]
+  },
+  {
+    "id": "po-jiangnanchun",
+    "era": "c. 838",
+    "poem": {
+      "title": "江南春",
+      "titlePy": "jiāng nán chūn",
+      "author": "杜牧",
+      "authorPy": "dù mù",
+      "dynasty": "唐",
+      "lines": [
+        [
+          "千里莺啼绿映红，",
+          "qiān lǐ yīng tí lǜ yìng hóng"
+        ],
+        [
+          "水村山郭酒旗风。",
+          "shuǐ cūn shān guō jiǔ qí fēng"
+        ],
+        [
+          "南朝四百八十寺，",
+          "nán cháo sì bǎi bā shí sì"
+        ],
+        [
+          "多少楼台烟雨中。",
+          "duō shǎo lóu tái yān yǔ zhōng"
+        ]
+      ]
+    },
+    "replies": [
+      "**Spring South of the River**\n\nFor a thousand li orioles sing, green set against red;\nin river villages and hill towns, tavern flags in the wind.\nThe Southern Dynasties' four hundred and eighty temples —\nhow many towers and terraces in the misty rain?",
+      "Key words:\n{莺|yīng} — oriole.\n{郭|guō} — the outer wall of a town.\n{酒旗|jiǔ qí} — a cloth flag hung outside taverns.\n{南朝|nán cháo} — the Southern Dynasties (420–589), based in Nanjing, famous for building Buddhist temples.",
+      "The first half is bright colour and sound. The second half turns grey and misty: those emperors poured fortunes into temples, and their dynasties fell anyway.",
+      "Many readers see a quiet warning to 杜牧's own Tang emperors, who were also spending heavily on Buddhism.",
+      "\"烟雨江南\" — misty, rainy Jiangnan — is still the dreamy image of the region around Suzhou, Hangzhou and Shanghai."
+    ]
+  },
+  {
+    "id": "po-guazhou",
+    "era": "1075",
+    "poem": {
+      "title": "泊船瓜洲",
+      "titlePy": "bó chuán guā zhōu",
+      "author": "王安石",
+      "authorPy": "wáng ān shí",
+      "dynasty": "宋",
+      "lines": [
+        [
+          "京口瓜洲一水间，",
+          "jīng kǒu guā zhōu yì shuǐ jiān"
+        ],
+        [
+          "钟山只隔数重山。",
+          "zhōng shān zhǐ gé shù chóng shān"
+        ],
+        [
+          "春风又绿江南岸，",
+          "chūn fēng yòu lǜ jiāng nán àn"
+        ],
+        [
+          "明月何时照我还？",
+          "míng yuè hé shí zhào wǒ huán"
+        ]
+      ]
+    },
+    "replies": [
+      "**Mooring at Guazhou**\n\nJingkou and Guazhou, just one stretch of water apart;\nMount Zhong lies only a few hills beyond.\nThe spring wind greens the south bank of the river again —\nbright moon, when will you light my way home?",
+      "Key words:\n{泊|bó} — to moor a boat.\n{一水间|yì shuǐ jiān} — separated by one river (the Yangtze).\n{钟山|zhōng shān} — Purple Mountain in Nanjing, where 王安石's home was.\n{还|huán} — to return.",
+      "The famous word is {绿|lǜ}. \"Green\" is an adjective, but here it's a verb: the wind *greens* the bank. You can see the colour spreading.",
+      "A Song writer, 洪迈, claimed to have seen the draft. 王安石 first wrote 到 (arrives), crossed it out for 过 (passes), then 入 (enters), then 满 (fills) — about ten tries — before landing on 绿.",
+      "王安石 was also the great reforming prime minister of the Northern Song. His 新法 reforms split the court into factions: his chief opponent was the historian 司马光, and 苏轼 was on the opposing side too."
+    ]
+  }
+]

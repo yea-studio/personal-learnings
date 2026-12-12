@@ -1,0 +1,74 @@
+[
+ {
+  "id": "europe",
+  "file": "europe.json",
+  "label": "Europe",
+  "name": "Ave Historia",
+  "handle": "avehistoria",
+  "avatar": "Æ",
+  "color": "navy"
+ },
+ {
+  "id": "asia",
+  "file": "asia.json",
+  "label": "Asia",
+  "name": "Silk & Monsoon",
+  "handle": "silkandmonsoon",
+  "avatar": "亞",
+  "color": "pop"
+ },
+ {
+  "id": "poems",
+  "file": "poems.json",
+  "label": "诗词 Poems",
+  "name": "唐风宋韵",
+  "handle": "tangsong",
+  "avatar": "诗",
+  "color": "soft"
+ },
+ {
+  "id": "chengyu",
+  "file": "chengyu.json",
+  "label": "成语",
+  "name": "成语一日",
+  "handle": "chengyu_daily",
+  "avatar": "成",
+  "color": "tan"
+ },
+ {
+  "id": "zhhistory",
+  "file": "zhhistory.json",
+  "label": "中国历史",
+  "name": "史记小札",
+  "handle": "shiji_notes",
+  "avatar": "史",
+  "color": "navy"
+ },
+ {
+  "id": "shanghai",
+  "file": "shanghai.json",
+  "label": "Shanghai",
+  "name": "外滩旧事 Bund Tales",
+  "handle": "bundtales",
+  "avatar": "沪",
+  "color": "grey"
+ },
+ {
+  "id": "london",
+  "file": "london.json",
+  "label": "London",
+  "name": "Mind the Past",
+  "handle": "mindthepast",
+  "avatar": "L",
+  "color": "paper"
+ },
+ {
+  "id": "stats",
+  "file": "stats.json",
+  "label": "Stats & Odds",
+  "name": "Sigma Snacks",
+  "handle": "sigmasnacks",
+  "avatar": "σ",
+  "color": "soft"
+ }
+]
