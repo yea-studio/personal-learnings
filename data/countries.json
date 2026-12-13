@@ -1,0 +1,987 @@
+[
+{
+"id": "012",
+"name": "Algeria",
+"region": "Africa"
+},
+{
+"id": "024",
+"name": "Angola",
+"region": "Africa"
+},
+{
+"id": "204",
+"name": "Benin",
+"region": "Africa"
+},
+{
+"id": "072",
+"name": "Botswana",
+"region": "Africa"
+},
+{
+"id": "854",
+"name": "Burkina Faso",
+"region": "Africa"
+},
+{
+"id": "108",
+"name": "Burundi",
+"region": "Africa"
+},
+{
+"id": "132",
+"name": "Cabo Verde",
+"region": "Africa"
+},
+{
+"id": "120",
+"name": "Cameroon",
+"region": "Africa"
+},
+{
+"id": "140",
+"name": "Central African Republic",
+"region": "Africa"
+},
+{
+"id": "148",
+"name": "Chad",
+"region": "Africa"
+},
+{
+"id": "174",
+"name": "Comoros",
+"region": "Africa"
+},
+{
+"id": "178",
+"name": "Republic of the Congo",
+"region": "Africa"
+},
+{
+"id": "180",
+"name": "DR Congo",
+"region": "Africa"
+},
+{
+"id": "384",
+"name": "Côte d'Ivoire",
+"region": "Africa"
+},
+{
+"id": "262",
+"name": "Djibouti",
+"region": "Africa"
+},
+{
+"id": "818",
+"name": "Egypt",
+"region": "Africa"
+},
+{
+"id": "226",
+"name": "Equatorial Guinea",
+"region": "Africa"
+},
+{
+"id": "232",
+"name": "Eritrea",
+"region": "Africa"
+},
+{
+"id": "748",
+"name": "Eswatini",
+"region": "Africa"
+},
+{
+"id": "231",
+"name": "Ethiopia",
+"region": "Africa"
+},
+{
+"id": "266",
+"name": "Gabon",
+"region": "Africa"
+},
+{
+"id": "270",
+"name": "Gambia",
+"region": "Africa"
+},
+{
+"id": "288",
+"name": "Ghana",
+"region": "Africa"
+},
+{
+"id": "324",
+"name": "Guinea",
+"region": "Africa"
+},
+{
+"id": "624",
+"name": "Guinea-Bissau",
+"region": "Africa"
+},
+{
+"id": "404",
+"name": "Kenya",
+"region": "Africa"
+},
+{
+"id": "426",
+"name": "Lesotho",
+"region": "Africa"
+},
+{
+"id": "430",
+"name": "Liberia",
+"region": "Africa"
+},
+{
+"id": "434",
+"name": "Libya",
+"region": "Africa"
+},
+{
+"id": "450",
+"name": "Madagascar",
+"region": "Africa"
+},
+{
+"id": "454",
+"name": "Malawi",
+"region": "Africa"
+},
+{
+"id": "466",
+"name": "Mali",
+"region": "Africa"
+},
+{
+"id": "478",
+"name": "Mauritania",
+"region": "Africa"
+},
+{
+"id": "480",
+"name": "Mauritius",
+"region": "Africa"
+},
+{
+"id": "504",
+"name": "Morocco",
+"region": "Africa"
+},
+{
+"id": "508",
+"name": "Mozambique",
+"region": "Africa"
+},
+{
+"id": "516",
+"name": "Namibia",
+"region": "Africa"
+},
+{
+"id": "562",
+"name": "Niger",
+"region": "Africa"
+},
+{
+"id": "566",
+"name": "Nigeria",
+"region": "Africa"
+},
+{
+"id": "646",
+"name": "Rwanda",
+"region": "Africa"
+},
+{
+"id": "678",
+"name": "São Tomé and Príncipe",
+"region": "Africa"
+},
+{
+"id": "686",
+"name": "Senegal",
+"region": "Africa"
+},
+{
+"id": "690",
+"name": "Seychelles",
+"region": "Africa"
+},
+{
+"id": "694",
+"name": "Sierra Leone",
+"region": "Africa"
+},
+{
+"id": "706",
+"name": "Somalia",
+"region": "Africa"
+},
+{
+"id": "710",
+"name": "South Africa",
+"region": "Africa"
+},
+{
+"id": "728",
+"name": "South Sudan",
+"region": "Africa"
+},
+{
+"id": "729",
+"name": "Sudan",
+"region": "Africa"
+},
+{
+"id": "834",
+"name": "Tanzania",
+"region": "Africa"
+},
+{
+"id": "768",
+"name": "Togo",
+"region": "Africa"
+},
+{
+"id": "788",
+"name": "Tunisia",
+"region": "Africa"
+},
+{
+"id": "800",
+"name": "Uganda",
+"region": "Africa"
+},
+{
+"id": "894",
+"name": "Zambia",
+"region": "Africa"
+},
+{
+"id": "716",
+"name": "Zimbabwe",
+"region": "Africa"
+},
+{
+"id": "008",
+"name": "Albania",
+"region": "Europe"
+},
+{
+"id": "020",
+"name": "Andorra",
+"region": "Europe"
+},
+{
+"id": "040",
+"name": "Austria",
+"region": "Europe"
+},
+{
+"id": "112",
+"name": "Belarus",
+"region": "Europe"
+},
+{
+"id": "056",
+"name": "Belgium",
+"region": "Europe"
+},
+{
+"id": "070",
+"name": "Bosnia and Herzegovina",
+"region": "Europe"
+},
+{
+"id": "100",
+"name": "Bulgaria",
+"region": "Europe"
+},
+{
+"id": "191",
+"name": "Croatia",
+"region": "Europe"
+},
+{
+"id": "196",
+"name": "Cyprus",
+"region": "Europe"
+},
+{
+"id": "203",
+"name": "Czechia",
+"region": "Europe"
+},
+{
+"id": "208",
+"name": "Denmark",
+"region": "Europe"
+},
+{
+"id": "233",
+"name": "Estonia",
+"region": "Europe"
+},
+{
+"id": "246",
+"name": "Finland",
+"region": "Europe"
+},
+{
+"id": "250",
+"name": "France",
+"region": "Europe"
+},
+{
+"id": "276",
+"name": "Germany",
+"region": "Europe"
+},
+{
+"id": "300",
+"name": "Greece",
+"region": "Europe"
+},
+{
+"id": "348",
+"name": "Hungary",
+"region": "Europe"
+},
+{
+"id": "352",
+"name": "Iceland",
+"region": "Europe"
+},
+{
+"id": "372",
+"name": "Ireland",
+"region": "Europe"
+},
+{
+"id": "380",
+"name": "Italy",
+"region": "Europe"
+},
+{
+"id": "428",
+"name": "Latvia",
+"region": "Europe"
+},
+{
+"id": "438",
+"name": "Liechtenstein",
+"region": "Europe"
+},
+{
+"id": "440",
+"name": "Lithuania",
+"region": "Europe"
+},
+{
+"id": "442",
+"name": "Luxembourg",
+"region": "Europe"
+},
+{
+"id": "470",
+"name": "Malta",
+"region": "Europe"
+},
+{
+"id": "498",
+"name": "Moldova",
+"region": "Europe"
+},
+{
+"id": "492",
+"name": "Monaco",
+"region": "Europe"
+},
+{
+"id": "499",
+"name": "Montenegro",
+"region": "Europe"
+},
+{
+"id": "528",
+"name": "Netherlands",
+"region": "Europe"
+},
+{
+"id": "807",
+"name": "North Macedonia",
+"region": "Europe"
+},
+{
+"id": "578",
+"name": "Norway",
+"region": "Europe"
+},
+{
+"id": "616",
+"name": "Poland",
+"region": "Europe"
+},
+{
+"id": "620",
+"name": "Portugal",
+"region": "Europe"
+},
+{
+"id": "642",
+"name": "Romania",
+"region": "Europe"
+},
+{
+"id": "643",
+"name": "Russia",
+"region": "Europe"
+},
+{
+"id": "674",
+"name": "San Marino",
+"region": "Europe"
+},
+{
+"id": "688",
+"name": "Serbia",
+"region": "Europe"
+},
+{
+"id": "703",
+"name": "Slovakia",
+"region": "Europe"
+},
+{
+"id": "705",
+"name": "Slovenia",
+"region": "Europe"
+},
+{
+"id": "724",
+"name": "Spain",
+"region": "Europe"
+},
+{
+"id": "752",
+"name": "Sweden",
+"region": "Europe"
+},
+{
+"id": "756",
+"name": "Switzerland",
+"region": "Europe"
+},
+{
+"id": "804",
+"name": "Ukraine",
+"region": "Europe"
+},
+{
+"id": "826",
+"name": "United Kingdom",
+"region": "Europe"
+},
+{
+"id": "336",
+"name": "Vatican City",
+"region": "Europe"
+},
+{
+"id": "004",
+"name": "Afghanistan",
+"region": "Asia"
+},
+{
+"id": "051",
+"name": "Armenia",
+"region": "Asia"
+},
+{
+"id": "031",
+"name": "Azerbaijan",
+"region": "Asia"
+},
+{
+"id": "048",
+"name": "Bahrain",
+"region": "Asia"
+},
+{
+"id": "050",
+"name": "Bangladesh",
+"region": "Asia"
+},
+{
+"id": "064",
+"name": "Bhutan",
+"region": "Asia"
+},
+{
+"id": "096",
+"name": "Brunei",
+"region": "Asia"
+},
+{
+"id": "116",
+"name": "Cambodia",
+"region": "Asia"
+},
+{
+"id": "156",
+"name": "China",
+"region": "Asia"
+},
+{
+"id": "268",
+"name": "Georgia",
+"region": "Asia"
+},
+{
+"id": "356",
+"name": "India",
+"region": "Asia"
+},
+{
+"id": "360",
+"name": "Indonesia",
+"region": "Asia"
+},
+{
+"id": "364",
+"name": "Iran",
+"region": "Asia"
+},
+{
+"id": "368",
+"name": "Iraq",
+"region": "Asia"
+},
+{
+"id": "376",
+"name": "Israel",
+"region": "Asia"
+},
+{
+"id": "392",
+"name": "Japan",
+"region": "Asia"
+},
+{
+"id": "400",
+"name": "Jordan",
+"region": "Asia"
+},
+{
+"id": "398",
+"name": "Kazakhstan",
+"region": "Asia"
+},
+{
+"id": "414",
+"name": "Kuwait",
+"region": "Asia"
+},
+{
+"id": "417",
+"name": "Kyrgyzstan",
+"region": "Asia"
+},
+{
+"id": "418",
+"name": "Laos",
+"region": "Asia"
+},
+{
+"id": "422",
+"name": "Lebanon",
+"region": "Asia"
+},
+{
+"id": "458",
+"name": "Malaysia",
+"region": "Asia"
+},
+{
+"id": "462",
+"name": "Maldives",
+"region": "Asia"
+},
+{
+"id": "496",
+"name": "Mongolia",
+"region": "Asia"
+},
+{
+"id": "104",
+"name": "Myanmar",
+"region": "Asia"
+},
+{
+"id": "524",
+"name": "Nepal",
+"region": "Asia"
+},
+{
+"id": "408",
+"name": "North Korea",
+"region": "Asia"
+},
+{
+"id": "512",
+"name": "Oman",
+"region": "Asia"
+},
+{
+"id": "586",
+"name": "Pakistan",
+"region": "Asia"
+},
+{
+"id": "275",
+"name": "Palestine",
+"region": "Asia"
+},
+{
+"id": "608",
+"name": "Philippines",
+"region": "Asia"
+},
+{
+"id": "634",
+"name": "Qatar",
+"region": "Asia"
+},
+{
+"id": "682",
+"name": "Saudi Arabia",
+"region": "Asia"
+},
+{
+"id": "702",
+"name": "Singapore",
+"region": "Asia"
+},
+{
+"id": "410",
+"name": "South Korea",
+"region": "Asia"
+},
+{
+"id": "144",
+"name": "Sri Lanka",
+"region": "Asia"
+},
+{
+"id": "760",
+"name": "Syria",
+"region": "Asia"
+},
+{
+"id": "158",
+"name": "Taiwan",
+"region": "Asia"
+},
+{
+"id": "762",
+"name": "Tajikistan",
+"region": "Asia"
+},
+{
+"id": "764",
+"name": "Thailand",
+"region": "Asia"
+},
+{
+"id": "626",
+"name": "Timor-Leste",
+"region": "Asia"
+},
+{
+"id": "792",
+"name": "Turkey",
+"region": "Asia"
+},
+{
+"id": "795",
+"name": "Turkmenistan",
+"region": "Asia"
+},
+{
+"id": "784",
+"name": "United Arab Emirates",
+"region": "Asia"
+},
+{
+"id": "860",
+"name": "Uzbekistan",
+"region": "Asia"
+},
+{
+"id": "704",
+"name": "Vietnam",
+"region": "Asia"
+},
+{
+"id": "887",
+"name": "Yemen",
+"region": "Asia"
+},
+{
+"id": "028",
+"name": "Antigua and Barbuda",
+"region": "Americas"
+},
+{
+"id": "032",
+"name": "Argentina",
+"region": "Americas"
+},
+{
+"id": "044",
+"name": "Bahamas",
+"region": "Americas"
+},
+{
+"id": "052",
+"name": "Barbados",
+"region": "Americas"
+},
+{
+"id": "084",
+"name": "Belize",
+"region": "Americas"
+},
+{
+"id": "068",
+"name": "Bolivia",
+"region": "Americas"
+},
+{
+"id": "076",
+"name": "Brazil",
+"region": "Americas"
+},
+{
+"id": "124",
+"name": "Canada",
+"region": "Americas"
+},
+{
+"id": "152",
+"name": "Chile",
+"region": "Americas"
+},
+{
+"id": "170",
+"name": "Colombia",
+"region": "Americas"
+},
+{
+"id": "188",
+"name": "Costa Rica",
+"region": "Americas"
+},
+{
+"id": "192",
+"name": "Cuba",
+"region": "Americas"
+},
+{
+"id": "212",
+"name": "Dominica",
+"region": "Americas"
+},
+{
+"id": "214",
+"name": "Dominican Republic",
+"region": "Americas"
+},
+{
+"id": "218",
+"name": "Ecuador",
+"region": "Americas"
+},
+{
+"id": "222",
+"name": "El Salvador",
+"region": "Americas"
+},
+{
+"id": "304",
+"name": "Greenland",
+"region": "Americas"
+},
+{
+"id": "308",
+"name": "Grenada",
+"region": "Americas"
+},
+{
+"id": "320",
+"name": "Guatemala",
+"region": "Americas"
+},
+{
+"id": "328",
+"name": "Guyana",
+"region": "Americas"
+},
+{
+"id": "332",
+"name": "Haiti",
+"region": "Americas"
+},
+{
+"id": "340",
+"name": "Honduras",
+"region": "Americas"
+},
+{
+"id": "388",
+"name": "Jamaica",
+"region": "Americas"
+},
+{
+"id": "484",
+"name": "Mexico",
+"region": "Americas"
+},
+{
+"id": "558",
+"name": "Nicaragua",
+"region": "Americas"
+},
+{
+"id": "591",
+"name": "Panama",
+"region": "Americas"
+},
+{
+"id": "600",
+"name": "Paraguay",
+"region": "Americas"
+},
+{
+"id": "604",
+"name": "Peru",
+"region": "Americas"
+},
+{
+"id": "659",
+"name": "Saint Kitts and Nevis",
+"region": "Americas"
+},
+{
+"id": "662",
+"name": "Saint Lucia",
+"region": "Americas"
+},
+{
+"id": "670",
+"name": "Saint Vincent and the Grenadines",
+"region": "Americas"
+},
+{
+"id": "740",
+"name": "Suriname",
+"region": "Americas"
+},
+{
+"id": "780",
+"name": "Trinidad and Tobago",
+"region": "Americas"
+},
+{
+"id": "840",
+"name": "United States",
+"region": "Americas"
+},
+{
+"id": "858",
+"name": "Uruguay",
+"region": "Americas"
+},
+{
+"id": "862",
+"name": "Venezuela",
+"region": "Americas"
+},
+{
+"id": "036",
+"name": "Australia",
+"region": "Oceania"
+},
+{
+"id": "242",
+"name": "Fiji",
+"region": "Oceania"
+},
+{
+"id": "296",
+"name": "Kiribati",
+"region": "Oceania"
+},
+{
+"id": "584",
+"name": "Marshall Islands",
+"region": "Oceania"
+},
+{
+"id": "583",
+"name": "Micronesia",
+"region": "Oceania"
+},
+{
+"id": "520",
+"name": "Nauru",
+"region": "Oceania"
+},
+{
+"id": "554",
+"name": "New Zealand",
+"region": "Oceania"
+},
+{
+"id": "585",
+"name": "Palau",
+"region": "Oceania"
+},
+{
+"id": "598",
+"name": "Papua New Guinea",
+"region": "Oceania"
+},
+{
+"id": "882",
+"name": "Samoa",
+"region": "Oceania"
+},
+{
+"id": "090",
+"name": "Solomon Islands",
+"region": "Oceania"
+},
+{
+"id": "776",
+"name": "Tonga",
+"region": "Oceania"
+},
+{
+"id": "798",
+"name": "Tuvalu",
+"region": "Oceania"
+},
+{
+"id": "548",
+"name": "Vanuatu",
+"region": "Oceania"
+}
+]

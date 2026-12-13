@@ -21,6 +21,8 @@ Eight "accounts" post short threads. Tap a post to open the thread, where each r
 - All content is in `data/`: one JSON file per topic, listed in `data/topics.json`.
 - **The mix:** each topic is shuffled, then topics are interleaved by weighted random choice, never twice in a row. The order stays the same all day and changes the next day, or when you tap shuffle.
 - Bookmarks, pinyin on/off and day/night mode are saved on the phone (localStorage). Night mode follows the phone's setting until you tap the moon/sun button.
+- **Read threads disappear:** a thread counts as read once you scroll past it or open it, and it won't show in the feed again. When a topic runs out you can bring them back.
+- **Countries game** (globe button): tap where each country is, 10 per round, by region. Closer taps score more; countries you miss come back more often. The map (Natural Earth, via the `world-atlas` package) and d3 load from jsDelivr the first time, then are cached. Country names and regions are in `data/countries.json`.
 - **Scroll memory:** the app remembers which post was at the top of the screen (and the thread you had open). Reopening it takes you back there, as long as the mix hasn't changed (same day, no shuffle).
 
 ## Run locally

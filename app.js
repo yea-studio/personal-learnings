@@ -164,9 +164,35 @@ function postCard(t) {
 }
 
 /* feed */
+/* ---------------- seen threads ----------------
+   A thread counts as seen once you've scrolled past it in the feed or opened it.
+   Seen threads are left out of the feed until you choose to bring them back. */
+let seen = new Set(store.get("seen", []));
+function markSeen(ids) {
+  let changed = false;
+  for (const id of ids) if (!seen.has(id)) { seen.add(id); changed = true; }
+  if (changed) store.set("seen", [...seen]);
+}
+function markScrolledPast() {
+  if ($("#feedView").hidden) return;
+  const top = barH();
+  const past = [...document.querySelectorAll("#feedItems .post")]
+    .filter((p) => p.getBoundingClientRect().bottom < top)
+    .map((p) => p.dataset.open);
+  markSeen(past);
+}
+const inScope = (key) => (key === "all" ? state.threads : state.threads.filter((t) => t.topic === key));
 function feedList(key) {
-  if (key === "all") return mix(state.threads, currentSeed());
-  return mix(state.threads.filter((t) => t.topic === key), currentSeed());
+  // mix everything first, then drop read threads, so the order stays stable as you read
+  return mix(inScope(key), currentSeed()).filter((t) => !seen.has(t.id));
+}
+function resetSeen(key) {
+  const ids = new Set(inScope(key).map((t) => t.id));
+  seen = new Set([...seen].filter((id) => !ids.has(id)));
+  store.set("seen", [...seen]);
+  store.set("pos", null);
+  renderFeed(key, { force: true });
+  toast("Read threads are back");
 }
 function renderFeed(key, { force = false } = {}) {
   const view = $("#feedView");
@@ -191,10 +217,17 @@ function appendBatch() {
   state.rendered += next.length;
   if (state.rendered >= state.list.length) {
     $("#sentinel")?.remove();
-    items.insertAdjacentHTML("afterend", `<div class="end">
+    const total = inScope(state.feedKey).length;
+    const unread = inScope(state.feedKey).filter((t) => !seen.has(t.id)).length;
+    const leftAfter = unread - state.list.filter((t) => !seen.has(t.id)).length;
+    items.insertAdjacentHTML("afterend", state.list.length ? `<div class="end">
       <h3>You're all caught up</h3>
-      <div>${state.list.length} threads in this mix.</div>
-      <button class="pill" data-shuffle>Shuffle a new mix <span class="arrow">→</span></button>
+      <div>That's every unread thread here. ${total - unread} of ${total} read so far.</div>
+      ${leftAfter > 0 ? `<button class="pill" data-shuffle>Load ${leftAfter} more <span class="arrow">→</span></button>` : ""}
+    </div>` : `<div class="end">
+      <h3>You've read all ${total} threads</h3>
+      <div>New threads will appear here as they're added.</div>
+      <button class="pill ghost" data-reset-seen>Read them again <span class="arrow">↻</span></button>
     </div>`);
   }
 }
@@ -207,6 +240,7 @@ mo.observe($("#feedView"), { childList: true });
 /* thread */
 function renderThread(id) {
   const t = state.byId[id];
+  if (t) markSeen([id]);
   const view = $("#threadView");
   showView("thread");
   if (!t) {
@@ -239,6 +273,14 @@ function renderThread(id) {
   window.scrollTo(0, 0);
 }
 
+/* map game (loaded on demand) */
+async function renderMap() {
+  showView("map");
+  window.scrollTo(0, 0);
+  const m = await import("./map.js?v=12");
+  m.openMap($("#mapView"), { store, toast, esc });
+}
+
 /* saved */
 function renderSaved() {
   const view = $("#savedView");
@@ -266,15 +308,17 @@ function setChip(id) {
   });
 }
 function showView(name) {
-  for (const v of ["feed", "thread", "saved"]) $(`#${v}View`).hidden = v !== name;
+  for (const v of ["feed", "thread", "saved", "map"]) $(`#${v}View`).hidden = v !== name;
   const sub = name !== "feed";
   $("#backBtn").hidden = !sub;
   $("#brand").hidden = sub;
   $("#barTitle").hidden = !sub;
-  $("#barTitle").textContent = name === "thread" ? "Thread" : name === "saved" ? "Saved" : "";
+  $("#barTitle").textContent = { thread: "Thread", saved: "Saved", map: "Countries" }[name] || "";
   $("#chips").hidden = sub;
   $("#shuffleBtn").hidden = sub;
   $("#savedBtn").classList.toggle("on", name === "saved");
+  $("#mapBtn").classList.toggle("on", name === "map");
+  $("#pinyinBtn").hidden = name === "map";
 }
 
 function route() {
@@ -282,6 +326,7 @@ function route() {
   const [kind, arg] = h.split("/");
   if (kind === "t" && arg) return renderThread(decodeURIComponent(arg));
   if (kind === "saved") return renderSaved();
+  if (kind === "map") return renderMap();
   const key = kind === "topic" && state.topicById[arg] ? arg : "all";
   setChip(key);
   renderFeed(key);
@@ -322,10 +367,10 @@ function restoreAnchor() {
 let saveTimer;
 window.addEventListener("scroll", () => {
   clearTimeout(saveTimer);
-  saveTimer = setTimeout(saveAnchor, 250);
+  saveTimer = setTimeout(() => { markScrolledPast(); saveAnchor(); }, 250);
 }, { passive: true });
-window.addEventListener("pagehide", saveAnchor);
-document.addEventListener("visibilitychange", () => { if (document.hidden) saveAnchor(); });
+window.addEventListener("pagehide", () => { markScrolledPast(); saveAnchor(); });
+document.addEventListener("visibilitychange", () => { if (document.hidden) { markScrolledPast(); saveAnchor(); } });
 
 if ("scrollRestoration" in history) history.scrollRestoration = "manual";
 let lastHash = location.hash;
@@ -334,6 +379,7 @@ window.addEventListener("hashchange", () => {
   const prev = lastHash.replace(/^#\/?/, "").split("/")[0];
   if (prev !== "t" && prev !== "saved" && state.feedKey) {
     state.scroll[state.feedKey] = window.scrollY;
+    markScrolledPast();
     saveAnchor();
   }
   lastHash = location.hash;
@@ -365,6 +411,7 @@ document.addEventListener("click", async (e) => {
     return;
   }
   if (e.target.closest("[data-shuffle]")) return reshuffle();
+  if (e.target.closest("[data-reset-seen]")) return resetSeen(state.feedKey || "all");
   if (e.target.closest("[data-back]")) return goBack();
   const open = e.target.closest("[data-open]");
   if (open && !e.target.closest("a, button")) location.hash = `#/t/${open.dataset.open}`;
